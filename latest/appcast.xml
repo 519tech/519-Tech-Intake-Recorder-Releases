@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>519 Tech Intake Recorder</title>
         <item>
-            <title>0.2.6</title>
-            <pubDate>Tue, 20 Oct 2026 00:38:52 +0000</pubDate>
+            <title>0.2.7</title>
+            <pubDate>Wed, 21 Oct 2026 15:33:59 +0000</pubDate>
             <link>https://github.com/519tech/519-Tech-Intake-Recorder-Releases</link>
             <sparkle:channel>internal</sparkle:channel>
-            <sparkle:version>39348663674</sparkle:version>
-            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+            <sparkle:version>39623963436</sparkle:version>
+            <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/519tech/519-Tech-Intake-Recorder-Releases/releases/download/internal-v0.2.6/519-Tech-Intake-Recorder-0.2.6.dmg" length="2568234" type="application/octet-stream" sparkle:edSignature="KNB7vNnC55NeN9LUr1Bfg8E4glm3SFz+SaET1UBi9rObycglKkORZOmZQZ3WI+0L8zT6HqrUQHBLg6T+WXH4Aw=="/>
+            <enclosure url="https://github.com/519tech/519-Tech-Intake-Recorder-Releases/releases/download/internal-v0.2.7/519-Tech-Intake-Recorder-0.2.7.dmg" length="2568046" type="application/octet-stream" sparkle:edSignature="u2tDj5gXn2JYdtI68mBieE46LPwdlo/9/CGLZSxEoMtahWlmeW4seWSAChrfXb8dYYwldW+OjlGwBbruLVrQAA=="/>
         </item>
         <item>
             <title>0.1.2</title>
@@ -29,6 +29,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: il/goa8eS8mnxVkHB1pbLwxPEdZMiObVU1rExTc6yqUUH/iSz1LdfBKbXDqLiV3/xW4C254nILTNhqtfuhv5AA==
+edSignature: RI9VpySYuRbf7VA52HQRqwuwY2wquPoqFC0x7sxqLelYrGSxeFkk1TI4qSGq3ZdYtGTxcgCYORybADRGnmUwBw==
 length: 2154
 -->
