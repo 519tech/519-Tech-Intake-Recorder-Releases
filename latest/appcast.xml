@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>519 Tech Intake Recorder</title>
         <item>
-            <title>0.2.9</title>
-            <pubDate>Sat, 12 Dec 2026 12:48:53 +0000</pubDate>
+            <title>0.2.10</title>
+            <pubDate>Sat, 12 Dec 2026 13:26:29 +0000</pubDate>
             <link>https://github.com/519tech/519-Tech-Intake-Recorder-Releases</link>
             <sparkle:channel>internal</sparkle:channel>
-            <sparkle:version>48975951817</sparkle:version>
-            <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+            <sparkle:version>48979459372</sparkle:version>
+            <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/519tech/519-Tech-Intake-Recorder-Releases/releases/download/internal-v0.2.9/519-Tech-Intake-Recorder-0.2.9.dmg" length="2648817" type="application/octet-stream" sparkle:edSignature="LERWvanhcPdBA78lpnG+F/wsuFssefDmIuTjqWiN7gLRV9U1isYrQQoPoHm5MiuZ2a2j3t7tTxZu7cvsXDKjCQ=="/>
+            <enclosure url="https://github.com/519tech/519-Tech-Intake-Recorder-Releases/releases/download/internal-v0.2.10/519-Tech-Intake-Recorder-0.2.10.dmg" length="2697612" type="application/octet-stream" sparkle:edSignature="QCjH3ARr8JmmX6JDwnC2tz8GGP2AbT/iej2gLN9c1Pshys/+wKea0Cw6cI7exwbe5O6JSZErtCAYkf7UVDcqCQ=="/>
         </item>
         <item>
             <title>0.1.2</title>
@@ -29,6 +29,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: LQrv1bHQX0tQ/h/nKxIjs4n5pQAjGKSAivWtOjWrYUtNdLExoUlCMoRneQZGLW6DfKLVvEU/03XQ93icq0GDCA==
-length: 2154
+edSignature: WlGwM/XF1B0w4//7/8OPIta9mJEZIYlorNx54gCkY4av1HNVvb3XbbD6Zy09HEg4Edgs0rbEtM4FSZFwh1X3Dg==
+length: 2158
 -->
